@@ -31,6 +31,7 @@ python -m sitepulse check https://example.com
 | `links` | Crawls your pages and reports broken links |
 | `mixed_content` | Finds `http://` resources on your `https://` pages |
 | `dns` | Domain resolution and nameserver redundancy |
+| `caa` | DNS CAA records limiting which CAs may issue certificates |
 
 Run everything, or pick: `python -m sitepulse check https://example.com --checks ssl,headers`
 
@@ -94,7 +95,7 @@ Where we're headed — grab one and make it yours:
 
 - [ ] Uptime monitoring check (is it up *right now*, from multiple regions?)
 - [ ] Lighthouse performance/accessibility scores as a check
-- [ ] DNS CAA record presence check
+- [x] DNS CAA record presence check
 - [ ] `--format markdown` report output for pasting into issues
 - [ ] Screenshot-on-failure for visual regression hints
 - [ ] Scheduled monitoring mode with Slack/email alerts
