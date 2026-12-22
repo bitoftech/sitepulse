@@ -5,6 +5,7 @@ to ``CHECKS`` below (see CONTRIBUTING.md for the full walkthrough).
 """
 
 from sitepulse.checks.base import Check
+from sitepulse.checks.caa import CAACheck
 from sitepulse.checks.dns import DNSCheck
 from sitepulse.checks.headers import HeadersCheck
 from sitepulse.checks.http import HTTPCheck
@@ -19,6 +20,7 @@ CHECKS: dict[str, type[Check]] = {
     "links": LinksCheck,
     "mixed_content": MixedContentCheck,
     "dns": DNSCheck,
+    "caa": CAACheck,
 }
 
 
